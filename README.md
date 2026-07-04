@@ -1,55 +1,51 @@
-# 👋 Hi, I'm Jasur
+# 👋 Jasur Abduxakimov
 
-🎯 Aspiring Data Analyst | Python | SQL | Power BI
+🎯 Data Analyst (Excel | Power BI | SQL Basics)
 
 ---
 
 ## 🧠 About Me
-I am a self-learning Data Analyst focused on solving real-world business problems using data.
+I am a data analyst focused on turning raw data into actionable business insights.
 
 I work with:
-- Business data
-- Sales data
-- User behavior data
-- Financial datasets
+- Business analytics
+- Sales & finance data
+- Reporting & dashboards
 
 ---
 
 ## 🛠 Skills
 
-**Data Analysis:**
-- Python (Pandas, NumPy)
-- SQL (Joins, Aggregations, Window Functions)
-- Excel
+📊 Data Analysis:
+- Excel (Pivot Tables, Charts, Data Cleaning)
+- Power BI (Dashboards, Data Modeling)
+- Basic SQL (learning)
 
-**Visualization:**
+📈 Visualization:
 - Power BI
-- Matplotlib / Seaborn
+- Excel Charts
 
 ---
 
 ## 📊 Projects
 
-### 📈 1. Data Analysis Projects (Python)
-Cleaning, analyzing, and visualizing real datasets.
+### 📁 Excel Data Analysis Projects
+- Sales Performance Analysis
+- Customer Behavior Analysis
+- Financial Reporting
 
-### 🧮 2. SQL Case Studies
-Solving business problems using SQL queries.
-
-### 📊 3. Dashboards
-Interactive dashboards using Power BI.
-
-### 🤖 4. Machine Learning (Beginner)
-Basic prediction models and classification.
+### 📁 Power BI Dashboards
+- Sales Dashboard
+- Business KPI Dashboard
 
 ---
 
 ## 🎯 Goal
-To become a professional Data Analyst and work with real business data in international companies.
+To become a professional Data Analyst in a global company.
 
 ---
 
 ## 📫 Contact
 - Email: your-email@gmail.com
-- LinkedIn: your-linkedin-profile
+- LinkedIn: your-linkedin-url
 - GitHub: https://github.com/jasur-analytics
