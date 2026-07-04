@@ -1,51 +1,30 @@
-# 👋 Jasur Abduxakimov
+# 📊 Data Tahlil Portfoliom
 
-🎯 Data Analyst (Excel | Power BI | SQL Basics)
+GitHub profilimga xush kelibsiz!  
+Men ma’lumotlarni tahlil qilib, biznes qarorlar uchun foydali xulosalar chiqaraman.
 
----
+## 🧠 Men haqimda
+Men Data Analyst sifatida Excel va Power BI orqali ma’lumotlarni tahlil qilishni o‘rganmoqdaman.
 
-## 🧠 About Me
-I am a data analyst focused on turning raw data into actionable business insights.
+Men real biznes ma’lumotlari bilan ishlashni yoqtiraman va ulardan foydali xulosalar chiqaraman.
 
-I work with:
-- Business analytics
-- Sales & finance data
-- Reporting & dashboards
+Hozirda quyidagi yo‘nalishlarda projectlar qilmoqdaman:
+- Sotuv tahlili
+- Mijozlar segmentatsiyasi (RFM)
+- Biznes dashboardlar (Power BI)
 
----
+Maqsadim — professional Data Analyst bo‘lib, yirik kompaniyalarda ishlash.
 
-## 🛠 Skills
+## 📊 Loyihalar
 
-📊 Data Analysis:
-- Excel (Pivot Tables, Charts, Data Cleaning)
-- Power BI (Dashboards, Data Modeling)
-- Basic SQL (learning)
+### 📌 Excel Sotuv Tahlili
+- Eng ko‘p sotilgan mahsulotlar
+- Eng faol mijozlar
+- Biznes ko‘rsatkichlari tahlili
 
-📈 Visualization:
-- Power BI
-- Excel Charts
+### 📌 Power BI Dashboardlar
+- RFM mijozlar tahlili
+- Pizza sotuvlari dashboardi
 
----
-
-## 📊 Projects
-
-### 📁 Excel Data Analysis Projects
-- Sales Performance Analysis
-- Customer Behavior Analysis
-- Financial Reporting
-
-### 📁 Power BI Dashboards
-- Sales Dashboard
-- Business KPI Dashboard
-
----
-
-## 🎯 Goal
-To become a professional Data Analyst in a global company.
-
----
-
-## 📫 Contact
-- Email: your-email@gmail.com
-- LinkedIn: your-linkedin-url
-- GitHub: https://github.com/jasur-analytics
+## 🎯 Maqsad
+Professional Data Analyst bo‘lib, real biznes muammolarni ma’lumotlar orqali hal qilish.
